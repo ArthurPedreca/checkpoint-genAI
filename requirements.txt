@@ -1,0 +1,10 @@
+tensorflow==2.16.1
+numpy==1.26.4
+matplotlib==3.8.4
+medmnist==2.2.2
+pillow==10.4.0
+streamlit==1.37.1
+scikit-image==0.24.0
+pandas
+plotly
+altair
